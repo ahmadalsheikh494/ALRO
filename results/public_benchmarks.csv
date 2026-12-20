@@ -1,0 +1,14 @@
+task,mean_relative_l2,std_relative_l2_rounded
+darcy,0.00395,0.00000
+ns,0.01525,0.00005
+airfoil,0.00554,0.00050
+pipe,0.00371,0.00025
+plasticity,0.00284,0.00009
+poisson,0.00253,0.00017
+wave,0.00500,0.00007
+allen_cahn,0.00218,0.00078
+transport_smooth,0.00340,0.00019
+transport_disc,0.01627,0.00022
+shear_layer,0.03010,0.00044
+cno_darcy,0.00298,0.00010
+cno_airfoil,0.01027,0.00024

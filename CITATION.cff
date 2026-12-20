@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite the associated manuscript and the original datasets used in your experiments."
+title: "ALRO — Alternating Line-Resolvent Operator"
+type: software
+authors:
+  - family-names: Alsheikh
+    given-names: Ahmad
+  - family-names: Fischer
+    given-names: Andreas
+preferred-citation:
+  type: unpublished
+  title: "Learning PDE Solution Maps with Alternating Line Resolvents"
+  authors:
+    - family-names: Alsheikh
+      given-names: Ahmad
+    - family-names: Fischer
+      given-names: Andreas
