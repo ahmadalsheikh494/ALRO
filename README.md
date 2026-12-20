@@ -4,6 +4,10 @@ PyTorch implementation for **Learning PDE Solution Maps with Alternating Line Re
 
 ALRO learns local coefficients from a field, then solves tridiagonal systems along rows and columns. Each pair of solves carries information across the latent grid. The implementation supports periodic, Dirichlet and Neumann boundary conditions and includes an implicit backward pass.
 
+[![ALRO lifts the input onto a latent grid, solves row and column systems in each block, then restores the full resolution.](assets/alro-architecture.png)](assets/alro-architecture.png)
+
+**ALRO architecture.** (a) The full network. (b) One block learns the coefficients for the row and column solves while a second set of channels bypasses both. (c) Each grid line gives a tridiagonal system.
+
 This repository contains the ALRO model and experiments on 13 public PDE tasks. FNO, Geo-FNO and CNO identify the benchmark suites. All training commands run ALRO.
 
 ## Start on a laptop
